@@ -1,10 +1,11 @@
 {
- "generatedAt": "2026-12-15",
+ "generatedAt": "2026-12-16",
  "videos": [
   {"id":"CuxTmVCbG80","title":"IBM Business Automation","duration":"1:45","recommended":true},
   {"id":"6am17ENg5k4","title":"IBM Content Cortex: AI‑Driven Content, Reimagined","duration":"1:09","recommended":true},
   {"id":"bsQnnNIcFEc","title":"IBM Content Cortex: Agentic Content Services Platform","duration":"2:39","recommended":true},
   {"id":"exj7qyVNcBE","title":"IBM Decision Intelligence Enterprise Edition - Every Decision Matters","duration":"1:13","recommended":true},
+  {"id":"AoSccA2BqzQ","title":"AI-Driven Workplace Incident Management with IBM Cloud Pak for Business Automation","duration":"1:40","addedAt":"2026-12-16"},
   {"id":"cJRSwHZJ1U0","title":"IBM Content Cortex: Find answers, not just documents","duration":"1:13","addedAt":"2026-12-15"},
   {"id":"nX3UKtNRIkw","title":"End-to-End Shipment Automation with IBM Cloud Pak for Business Automation","duration":"5:09","addedAt":"2026-11-13"},
   {"id":"KpjL5EXQ-Bo","title":"IBM Decision Intelligence - Transform Decision Automation with AI","duration":"2:16"},
